@@ -6,7 +6,7 @@
   
 "pubgm": true,
 "bgmi": true,
-"air": true,
+"air": false,
 
 "pubgm_msg": "PUBG GLOBAL ONLINE",
 "bgmi_msg": "USE BGMI AIR",
