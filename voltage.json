@@ -1,12 +1,12 @@
 {
-  "version": "4.0",
+  "version": "5.0",
   "url": "https://t.me",
   "start_enabled": true,
   "start_msg": "Loader Online",
   
 "pubgm": true,
 "bgmi": true,
-"air": false,
+"air": true,
 
 "pubgm_msg": "PUBG GLOBAL ONLINE",
 "bgmi_msg": "USE BGMI AIR",
