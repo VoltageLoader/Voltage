@@ -1,0 +1,60 @@
+void Fucker()
+{
+    uintptr_t Pawn = *(uintptr_t *)(Cheat::localController + 0x440);
+    if (Pawn == 0)
+        return;
+
+    uintptr_t *CharacterMovement = (uintptr_t *)(Cheat::localPlayer + 0x4a0);
+    if (CharacterMovement != nullptr)
+    {
+        uintptr_t *PawnRootComponent = (uintptr_t *)(Pawn + 0x1b0);
+        if (PawnRootComponent != nullptr)
+        {
+            uintptr_t Fucker2 = *(uintptr_t *)(Cheat::localPlayer + 0x4a0);
+
+            *(float *)(Cheat::localPlayer + 0x1080) = 4;
+            *(float *)(Cheat::localPlayer + 0x1084) = 1314520;
+            *(float *)(Cheat::localPlayer + 0x2930) = 1.2;
+
+            *(float *)(Cheat::localPlayer + 0x64) = 0.01f;
+            *(float *)(Cheat::localPlayer + 0x68) = 0.01f;
+
+            *(float *)(Fucker2 + 0x1b8) = 150.0f;
+            *(int *)(Fucker2 + 0xc8) = 0;
+            *(float *)(Fucker2 + 0x6c) = -1.0f;
+            *(float *)(Fucker2 + 0x70) = 0.01f;
+            *(float *)(Fucker2 + 0x200) = 0;
+            *(int *)(Fucker2 + 0x3c) = 33000000;
+            *(float *)(Fucker2 + 0xB60) = 3500;
+            *(float *)(Fucker2 + 0x3E8) = 54020;
+            *(float *)(Fucker2 + 0x1bc) = 2200;
+        }
+    }
+}
+
+void Fucker()
+{
+    if (!Cheat::localController || !Cheat::localPlayer)
+        return;
+
+    uintptr_t Pawn = *(uintptr_t *)(Cheat::localController + 0x4b8);
+    if (!Pawn)
+        return;
+
+    uintptr_t RootComponent = *(uintptr_t *)(Pawn + 0x208);
+    if (!RootComponent)
+        return;
+
+    uintptr_t Movement = *(uintptr_t *)(Cheat::localPlayer + 0x518);
+    if (!Movement)
+        return;
+
+    *(float *)(Movement + 0x214) = -1.0f;
+    *(float *)(Movement + 0x218) = 150.0f;
+    *(float *)(Movement + 0x21c) = 2200.0f;
+    *(uint8_t *)(Movement + 0x22c) = 0;
+    *(float *)(Movement + 0x254) = 3500.0f;
+    *(float *)(Movement + 0x268) = 54020.0f;
+    *(float *)(Movement + 0x28c) = 0.01f;
+}
+
